@@ -1,4 +1,4 @@
-* Installation
+* [Installation](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Installation)
     * Additional requisites
     * Sample data
 * General notes on data formats
