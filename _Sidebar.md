@@ -5,13 +5,14 @@
     * [Sample data](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Sample-data)
 * [Graph Analysis](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Graph Analysis)
     * [Model set-up](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Model set up)
+    * [Verifying the axial map](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Verifying-the-axial-map)
+    * [Verifying the unlinks](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Verifying-the-unlinks)
+    * [DepthmapX remote analysis](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/DepthmpaX-remote-analysis)
     * [Data store](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Data-store)
-    * Verifying the axial map
-    * Verifying the unlinks
-    * DepthmapX remote analysis
-* Attributes Explorer
-    * Attribute symbology
-    * Attribute statistics
-    * Attribute charts
+* [Attributes Explorer](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Attributes-explorer)
+    * [Attribute symbology](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Attribute-symbology)
+    * [Attribute statistics](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Attribute-statistics)
+    * [Attribute charts](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Attribute-charts)
 * [FAQ](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/FAQ)
 * [Tutorials](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Tutorials)
+* [Support](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Support)
