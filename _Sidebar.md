@@ -14,4 +14,4 @@
     * Attribute statistics
     * Attribute charts
 * [FAQ](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/FAQ)
-* Tutorials
+* [Tutorials](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Tutorials)
