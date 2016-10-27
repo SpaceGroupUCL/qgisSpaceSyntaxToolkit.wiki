@@ -13,5 +13,5 @@
     * Attribute symbology
     * Attribute statistics
     * Attribute charts
-* FAQ
+* [FAQ](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/FAQ)
 * Tutorials
