@@ -1,5 +1,0 @@
-The “Graph Analysis” module is a side panel that supports the verification and analysis of the space syntax network model. This model consists of an axial map layer, representing the open spaces network as lines, and an “unlinks” layer, indicating bridges and tunnels where there is no level crossing between lines that intersect in the map. The “Graph Analysis” module has a verification tool to check the geometric and topological integrity of each of these layers, helping the user correct problems before running the analysis. The “depthmapX remote” tool controls the axial and segment analysis performed in depthmapXnet, via a direct link from QGIS, which sends the model and analysis parameters, and receives back the results once the calculations are completed.
-
-![graph analysis dialog](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%204_sst_graph_analysis.png)
-
-"Graph Analysis" module tools panel
