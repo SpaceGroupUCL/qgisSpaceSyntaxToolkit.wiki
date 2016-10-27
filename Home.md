@@ -1,4 +1,5 @@
-#![SST Logo](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/v0.1.5/esstoolkit/icons/esst_logo.png) Welcome to the Space Syntax Toolkit wiki!
+![SST Logo](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/v0.1.5/esstoolkit/icons/esst_logo.png)
+#Welcome to the Space Syntax Toolkit wiki!
 
 This is an extended version of the “User Guide”, open to contributions from the SST user community.
 It covers the contents of the user guide, describing the installation, functionality and basic usage of the SST. But it also includes corrections and updates to this content. In addition, it has new sections such as FAQ and simple tutorials or step by step guides.
