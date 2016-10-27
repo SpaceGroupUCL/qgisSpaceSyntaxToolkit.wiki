@@ -11,5 +11,3 @@ This wiki does not aim to explain the theory and methods of space syntax, nor th
 * QGIS User Guide – http://docs.qgis.org/2.14/en/docs/user_manual/
 * QGIS Training Manual – http://docs.qgis.org/2.14/en/docs/training_manual/
 * QGIS Gentle introduction to GIS – http://docs.qgis.org/2.14/en/docs/gentle_gis_introduction/ 
-
-

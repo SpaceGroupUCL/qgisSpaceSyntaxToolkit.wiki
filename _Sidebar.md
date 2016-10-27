@@ -1,7 +1,7 @@
 * [Home](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki)
 * [Installation](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Installation)
     * [Additional requisites](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Additional-requisites)
-* General notes on data formats
+* [General notes on data formats](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/General-notes-on-data-formats)
     * [Sample data](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Sample-data)
 * Graph Analysis
     * Model set-up
