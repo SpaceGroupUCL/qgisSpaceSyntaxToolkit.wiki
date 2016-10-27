@@ -1,4 +1,9 @@
-In case of problems with the SST you can submit an [issue in the repository](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/issues), stating the version of the tool used, the operating system, the problem encountered, and whenever possible include the error message, an image or a sample data set that helps reproduce and fix the problem.
+In case of problems with the SST you can submit an [issue in the repository](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/issues), indicating:
+* the version of the tool used,
+* the operating system,
+* the problem encountered,
+* if possible, the error message,
+* an image or a sample data set that helps reproduce and fix the problem.
 
 In the issues list you can also add suggestions for new features, new tools or simply enhancements of the current tools. If you have Python programming skills, you're most welcome to contribute your own fixes and improvements to the SST.
 
