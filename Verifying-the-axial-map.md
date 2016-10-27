@@ -32,7 +32,8 @@ h) __Islands__ – groups of intersecting lines that are disconnected from the m
 ## Verification process
 Clicking the “Verify” button in the “Verify layer” tab starts the verification of the selected layer, and when the process concludes, any problems found will be listed in a report. The problems listed in the report can be filtered by type of problem in the “All problems” drop-down menu. The number in brackets indicates the total number of occurrences of a problem.
 
-![full report](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%208a_rsst_map_verification_11_problems.png)![filtered list](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%208b_sst_map_verification_problem_island.png)
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%208a_rsst_map_verification_11_problems.png" "full report" width="300">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%208b_sst_map_verification_problem_island.png" "filtered list" width="300">
 
 When verifying the axial map, if an unlinks layer is selected, the unlinks are taken into account and can reveal topological problems due to unlink disconnections. This unlinks layer must also be verified and fixed for the axial map verification results to be completely correct. (See [Verifying the unlinks](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Verifying-the-unlinks)).
 
