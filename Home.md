@@ -1,4 +1,4 @@
-![SST Logo](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/v0.1.5/esstoolkit/icons/esst_logo.png)
+![SST Logo](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/esstoolkit/icons/esst_logo.png)
 #Welcome to the Space Syntax Toolkit wiki!
 
 This is an extended version of the “User Guide”, open to contributions from the SST user community.
