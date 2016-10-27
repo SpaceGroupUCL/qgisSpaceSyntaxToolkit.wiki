@@ -4,6 +4,8 @@
 This is an extended version of the “User Guide”, open to contributions from the SST user community.
 It covers the contents of the user guide, describing the installation, functionality and basic usage of the SST. But it also includes corrections and updates to this content. In addition, it has new sections such as FAQ and simple tutorials or step by step guides.
 
+We welcome your suggestions and contributions to this wiki! Get in touch via the space syntax toolkit mailing list on Jiscmail.
+
 This wiki does not aim to explain the theory and methods of space syntax, nor the standard features and operation of QGIS or depthmapX. Please refer to the respective literature and documentation for information on these other essential aspects, namely:
 * Space Syntax Online Training Platform – http://www.spacesyntax.net/online-training-platform/
 * Space Syntax methodologies manual – http://discovery.ucl.ac.uk/1415080/
