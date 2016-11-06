@@ -14,19 +14,19 @@ monochrome, where this value represents the maximum width/size.
 
 Below are examples of the different colour range settings: classic (top), red-blue, greyscale and monochrome (bottom) with varying line width.
 
-<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2017%20and%2019a_sst_explorer_symbology_colour_blackback.png" "classic symbology" width="500">
-<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2019b_sst_explorer_symbology_redblue_blackback.png" "red blue symbology" width="500">
-<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2019c_sst_explorer_symbology_greyscale_blackback.png" "greyscale symbology" width="500">
-<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2019d_sst_explorer_symbology_monochrome_thick.png" "line width symbology" width="200">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2017%20and%2019a_sst_explorer_symbology_colour_blackback.png" "classic symbology" width="550">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2019b_sst_explorer_symbology_redblue_blackback.png" "red blue symbology" width="550">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2019c_sst_explorer_symbology_greyscale_blackback.png" "greyscale symbology" width="550">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2019d_sst_explorer_symbology_monochrome_thick.png" "line width symbology" width="150">
 
 ## Other style parameters
 
 The layers can have point, line or polygon features, and the colour settings are applied to all types of layers. The “Width / Size” parameter affects the size of points, the line width of lines, and the outline width of polygons. The size of points is by default 2.5, so that they are clearly visible, while the default line or outline width is 0.25. The outline of polygons is always black. In monochrome range, the polygons show a varying density hatch pattern.
 
-<img src="hhttps://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2020a_sst_explorer_symbology_pedcounts_colour.png" "classic points" width="300">
-<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2020b_sst_explorer_symbology_pedcounts_b%26w.png" "monochrome points" width="300">
-<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2020c_sst_explorer_symbology_census_colour.png" "classic polygons" width="300">
-<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2020d_sst_explorer_symbology_census_b%26w.png" "monochrome polygons" width="300">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2020a_sst_explorer_symbology_pedcounts_colour.png" "classic points" width="550">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2020b_sst_explorer_symbology_pedcounts_b%26w.png" "monochrome points" width="550">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2020c_sst_explorer_symbology_census_colour.png" "classic polygons" width="550">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2020d_sst_explorer_symbology_census_b%26w.png" "monochrome polygons" width="550">
 
 ## Data range
 
