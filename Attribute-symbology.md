@@ -14,10 +14,10 @@ monochrome, where this value represents the maximum width/size.
 
 Below are examples of the different colour range settings: classic (top), red-blue, greyscale and monochrome (bottom) with varying line width.
 
-<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2017%20and%2019a_sst_explorer_symbology_colour_blackback.png" "classic symbology" width="350">
-<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2019b_sst_explorer_symbology_redblue_blackback.png" "red blue symbology" width="350">
-<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2019c_sst_explorer_symbology_greyscale_blackback.png" "greyscale symbology" width="350">
-<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2019d_sst_explorer_symbology_monochrome_thick.png" "line width symbology" width="300">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2017%20and%2019a_sst_explorer_symbology_colour_blackback.png" "classic symbology" width="500">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2019b_sst_explorer_symbology_redblue_blackback.png" "red blue symbology" width="500">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2019c_sst_explorer_symbology_greyscale_blackback.png" "greyscale symbology" width="500">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2019d_sst_explorer_symbology_monochrome_thick.png" "line width symbology" width="200">
 
 ## Other style parameters
 
