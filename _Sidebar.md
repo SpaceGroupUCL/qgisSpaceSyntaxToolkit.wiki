@@ -7,7 +7,7 @@
     * [Model set-up](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Model set up)
     * [Verifying the axial map](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Verifying-the-axial-map)
     * [Verifying the unlinks](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Verifying-the-unlinks)
-    * [DepthmapX remote analysis](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Depthmpax-remote-analysis)
+    * [DepthmapX remote analysis](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/DepthmapX-remote-analysis)
     * [Data store](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Data-store)
 * [Attributes Explorer](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Attributes-explorer)
     * [Attribute symbology](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/Attribute-symbology)
