@@ -35,5 +35,5 @@ The data range settings include:
 * Interval type – selects the colour range interval distribution, with option for “Equal intervals” (default), “Quantiles”, “Natural breaks” (slower) and “Custom (Equal)”. The custom range unlocks the limits controls.
 * Custom interval limits – the interval limits are by default the maximum (top) and minimum (bottom) values. With custom intervals the user can change the size of the top and bottom range, using a scale (bottom = 0 to top = 100) or the absolute value of the attribute. The other intervals in between are automatically calculated using equal intervals distribution. _This setting is equivalent to the slider controls in the “Colour Range” settings of depthmapX_.
 
-__Note:__
-The symbology applied to a layer can be further edited in the QGIS symbology dialog. These changes, however, are overridden by the “Attributes Explorer” module. The user should store any final display settings in a QGIS layer style file for later retrieval, or tweak the final display after finishing with this￼module.
+_Note:_
+_The symbology applied to a layer can be further edited in the QGIS symbology dialog. These changes, however, are overridden by the “Attributes Explorer” module. The user should store any final display settings in a QGIS layer style file for later retrieval, or tweak the final display after finishing with this￼module._
