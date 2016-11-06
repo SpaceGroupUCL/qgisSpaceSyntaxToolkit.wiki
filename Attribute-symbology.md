@@ -1,7 +1,6 @@
 The attribute symbology tab supports the display of maps with the standard settings from depthmapX, plus other settings that are useful for the space syntax community. The default style is applied as soon as an attribute is selected in the “Numeric attributes” list. The user can then change the colour and data range settings to create a custom symbology that is more appropriate to the specific attribute. To see the result of the changed settings, the user needs to click “Apply Symbology”. This also stores the new settings with the QGIS project, and they become the style for that attribute. The user can flip between different attributes and they are displayed with their individual custom styles.
 
-<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2018a_sst_explorer_symbology_layer_selected.png" "attributes symbology line defaults" width="400">
-<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2018b_sst_explorer_symbology_points_layer.png" "attributes symbology point defaults" width="400">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2018a_sst_explorer_symbology_layer_selected.png" "attributes symbology line defaults" width="300"><img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2018b_sst_explorer_symbology_points_layer.png" "attributes symbology point defaults" width="300">
 
 ## Colour settings
 
