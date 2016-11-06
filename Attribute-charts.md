@@ -10,5 +10,6 @@ In the case of the scatter plot, the dependent variable is set in the â€œY axisâ
 <img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2023a_sst_explorer_charts_scatter_int_regression.png" "scatter highlight" width="600">
 <img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2023b_sst_explorer_charts_scatter_int_select.png" "scatter selection" width="600">
 
-__Note:__
-The charts are provided by the excellent pyqtgraph Python package. Currently there is a rendering bug on Mac OSX that can show the histogram selection lines and the regression lines as very thick lines that obscure the chart. This only occurs with some attribute ranges. There is currently no other solution to the problem than switching the auxiliary lines off.
+_**Note:**_
+
+_The charts are provided by the excellent pyqtgraph Python package. Currently there is a rendering bug on Mac OSX that can show the histogram selection lines and the regression lines as very thick lines that obscure the chart. This only occurs with some attribute ranges. There is currently no other solution to the problem than switching the auxiliary lines off._
