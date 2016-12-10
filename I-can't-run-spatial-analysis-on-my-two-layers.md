@@ -10,3 +10,5 @@ The best practice for working with CRS is:
 * only work with those data layers from then on
 * ensure that any new layer created is in the correct CRS
 * if you export a layer to CAD and reimport it to QGIS, make sure that you set the correct CRS in the CRS window when opening it. dxf files does not contain any CRS information and you have to inform QGIS about it.
+
+[Back to the FAQ](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/FAQ)
