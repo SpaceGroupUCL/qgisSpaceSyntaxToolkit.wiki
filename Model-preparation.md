@@ -13,12 +13,12 @@
     6. Draw some axial lines, zooming into the Barnsbury area (defined by other layers)
 3. **Make unlinks**
     1. Create a new vector layer (shape file format)
-    2. Select 'Ppoint' type
+    2. Select 'Point' type
     3. Call it 'unlinks_new'
     4. Set the CRS to: EPSG 27700
     5. Draw some unlink objects where some axial lines intersect
 4. **Update axial “id” column**
     1. Select the axial layer
-    2. Choose the field calculater (abacus tool)
-    3. Update the existing id column
-    4. Use the expression “$rownum” (function in the Record group)
+    2. Choose the field calculator (abacus tool)
+    3. Select to update the existing id column
+    4. Use the expression “$id” (function in the Record group)
