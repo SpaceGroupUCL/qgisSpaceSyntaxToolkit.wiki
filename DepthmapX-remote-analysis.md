@@ -7,15 +7,15 @@ DepthmapXnet must be installed and running before starting an analysis (see [Add
 
 The “depthmapX remote” tab controls the analysis in depthmapXnet of the model consisting of the selected map and unlinks layers. The analysis settings in this panel emulate what one would find in depthmapX, but in a more compact layout. One can choose between axial (topological) and segment (angular) analysis. In the first case, the axial map and the unlinks are submitted, analysed and the analysis results returned. In the second case, the axial map and the unlinks are submitted, a segment map is created from these two layers, the segment map is analysed and the results are returned in the form of a segment map.
 
-<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2014a_sst_analysis_axial_report.png" "axial report" width="400">
-<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2014b_sst_analysis_segment_report_progress.png" "segment report" width="400">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2014a_sst_analysis_axial_report.png" width="400">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2014b_sst_analysis_segment_report_progress.png" width="400">
 
 The radius distance is “n” or “0” by default, meaning a full global analysis without radius restriction. The field accepts a list of comma-separated values for different radii, which are by default topological steps in the case of axial analysis, and metric distance in the case of segment analysis. The topological steps respect the way depthmapX works, where **radius 1 corresponds to connectivity, and radius 2 corresponds to the most local analysis, referred to as R3 in most literature**.
 
 Additional “Advanced settings” are available via the “Settings” button. Here the user can choose to calculate a full set of graph measures that are not used very often (unchecked by default), and to include choice measures in the analysis (checked by default). In the case of segment analysis, there are additional parameters: the type of radius distance (metric by default) can be metric, angular or topological; and the stubs removal percentage used when converting an axial map into segment map (40% by default).
 
-<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2015a_sst_analysis_axial_advanced_settings.png" "axial advanced" width="250">
-<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2015b_sst_analysis_segment_advanced_settings.png" "segment advanced" width="250">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2015a_sst_analysis_axial_advanced_settings.png" width="250">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2015b_sst_analysis_segment_advanced_settings.png" width="250">
 
 ## Output
 
