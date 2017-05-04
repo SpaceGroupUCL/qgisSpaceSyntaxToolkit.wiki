@@ -17,7 +17,7 @@ Below are examples of the different colour range settings: classic (top), red-bl
 <img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2017%20and%2019a_sst_explorer_symbology_colour_blackback.png" width="550">
 <img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2019b_sst_explorer_symbology_redblue_blackback.png" width="550">
 <img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2019c_sst_explorer_symbology_greyscale_blackback.png" width="550">
-<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2019d_sst_explorer_symbology_monochrome_thick.png" width="150">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2019d_sst_explorer_symbology_monochrome_thick.png" width="550">
 
 ## Other style parameters
 
