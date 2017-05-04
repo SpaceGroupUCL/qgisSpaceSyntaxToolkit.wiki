@@ -1,7 +1,7 @@
 The first step in setting up the space syntax model is to indicate in the “Map” and “Unlinks” tabs which of the existing vector layers should be used in the analysis. The map layer must be a lines layer, while the unlinks layer can be any type of feature, i.e. points, lines or polygons.
 
-<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%205_sst_map_setup_shape_file.png" "setting map layer" width="300">
-<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%205_sst_unlinks_setup_shape_file.png" "setting unlinks layer" width="300">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%205_sst_map_setup_shape_file.png" width="300">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%205_sst_unlinks_setup_shape_file.png" width="300">
 
 If there are no valid layers in the QGIS “Layers” panel the drop list will be empty. All layers must be in a [projected CRS](https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/wiki/My-axial-map-layer-doesn't-appear-listed-in-the-axial-map-drop-down-menu).
 
