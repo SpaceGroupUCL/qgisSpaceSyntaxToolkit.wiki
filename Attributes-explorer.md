@@ -6,4 +6,4 @@ The “Attributes Explorer” symbology, stats and charts tabs can be hidden by 
 
 To produce maps with a black background, as is typical of deptmapX and other space syntax software, you can change the canvas background colour. Go to “Project > Project Properties...”and in the “General Settings” section of the “General” tab (top) set it to black. There you can also change the selected feature’s colour (yellow by default). These settings are saved with the current QGIS project.
 
-<img src="hhttps://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2017%20and%2019a_sst_explorer_symbology_colour_blackback.png" width="600">
+<img src="https://github.com/SpaceGroupUCL/qgisSpaceSyntaxToolkit/blob/master/documents/images/figure%2017%20and%2019a_sst_explorer_symbology_colour_blackback.png" width="600">
