@@ -9,7 +9,8 @@ We welcome your suggestions and contributions to this wiki! Get in touch via the
 This wiki does not aim to explain the theory and methods of space syntax, nor the standard features and operation of QGIS or depthmapX. Please refer to the respective literature and documentation for information on these other essential aspects, namely:
 * Space Syntax Online Training Platform – http://www.spacesyntax.net/online-training-platform/
 * Space Syntax methodologies manual – http://discovery.ucl.ac.uk/1415080/
-* DepthmapX – https://varoudis.github.io/depthmapX/
+* depthmapX - https://varoudis.github.io/depthmapX/
+* Introduction to Depthmap 10 – http://archtech.gr/varoudis/depthmapX/LearningMaterial/introduction_depthmap-v10-website.pdf
 * QGIS User Guide – http://docs.qgis.org/2.14/en/docs/user_manual/
 * QGIS Training Manual – http://docs.qgis.org/2.14/en/docs/training_manual/
 * QGIS Gentle introduction to GIS – http://docs.qgis.org/2.14/en/docs/gentle_gis_introduction/ 
